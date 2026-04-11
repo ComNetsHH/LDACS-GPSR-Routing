@@ -1,0 +1,16 @@
+inet/*
+.metadata/
+.settings/
+.vscode/
+simulations/results/
+simulations/.cmdenv-log
+simulations/.qtenvrc
+out/
+src/intairnet-gpsr*
+src/Makefile
+Makefile
+.DS_Store
+*.so
+src/*.so
+src/GpsrModified_m.cc
+src/GpsrModified_m.h
